@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Jun-Sik Lim</title>
+  <meta name="description" content="Research programme of Jun-Sik Lim in One Health Surveillance Data Science, from multi-host and multi-pathogen surveillance to integrated surveillance design.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="stylesheet" href="assets/site.css">
+
+  <style>
+    /* Research roadmap */
+    .approach-paragraph { margin-top: 12px; }
+    .research-roadmap .roadmap-phase > div { min-width: 0; }
+    .research-roadmap {
+      margin: 16px 0 0;
+      padding: 0 16px;
+      border: 1px solid var(--line, #ddd);
+      border-radius: 5px;
+    }
+    .research-roadmap .roadmap-phase {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 144px;
+      align-items: center;
+      gap: 24px;
+      padding: 19px 0;
+    }
+    .research-roadmap .roadmap-phase + .roadmap-phase {
+      border-top: 1px solid var(--line, #ddd);
+    }
+    .research-roadmap .phase-label {
+      color: var(--muted, #666);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+    .research-roadmap h3 {
+      font-size: 16px;
+      line-height: 1.35;
+      margin: 0 0 5px;
+    }
+    .research-roadmap .phase-description {
+      font-size: 14px;
+      color: #333;
+      line-height: 1.5;
+    }
+    .research-roadmap .phase-network {
+      display: block;
+      width: 100%;
+      height: auto;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 11px;
+    }
+    .research-roadmap .network-edge {
+      stroke: #aaa;
+      stroke-width: 1;
+      fill: none;
+    }
+    .research-roadmap .network-host {
+      fill: #e3ebf3;
+      stroke: #7194ba;
+      stroke-width: 1;
+    }
+    .research-roadmap .network-p1 {
+      fill: #f1e0dc;
+      stroke: #c98c7f;
+      stroke-width: 1;
+    }
+    .research-roadmap .network-p2 {
+      fill: #eee8d8;
+      stroke: #b9a16c;
+      stroke-width: 1;
+    }
+    .research-roadmap .network-p3 {
+      fill: #dfede7;
+      stroke: #79a99b;
+      stroke-width: 1;
+    }
+    .research-roadmap .network-label {
+      fill: #222;
+      text-anchor: middle;
+      dominant-baseline: middle;
+    }
+    .research-roadmap figcaption {
+      padding: 0 0 13px;
+      color: var(--muted, #666);
+      font-size: 12px;
+    }
+    @media (max-width: 560px) {
+      .research-roadmap { padding: 0 12px; }
+      .research-roadmap .roadmap-phase {
+        grid-template-columns: minmax(0, 1fr) 104px;
+        gap: 10px;
+        padding: 16px 0;
+      }
+      .research-roadmap h3 { font-size: 15px; }
+      .research-roadmap .phase-description { font-size: 13px; }
+    }
+  </style>
+
+</head>
+<body>
+<main class="page">
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a class="brand" href="index.html">Jun-Sik Lim</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="research.html" aria-current="page">Research</a>
+      <a href="surveillance-data-science.html">Surveillance Data Science</a>
+      <a href="talks-service.html">Talks &amp; Service</a>
+      <a href="cv.html">CV</a>
+    </div>
+  </nav>
+
+  <div class="section-intro">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Research</div>
+    <h1 class="page-title">Research</h1>
+    <p class="lede">Quantitative infectious disease epidemiology across wildlife, livestock, and human systems, with a focus on transmission and surveillance at their interfaces.</p>
+  </div>
+
+  <section aria-labelledby="long-term-programme">
+    <h2 id="long-term-programme">Long-term research programme: One Health Surveillance Data Science</h2>
+    <figure class="research-roadmap" aria-label="Three phases of the long-term research programme">
+
+      <div class="roadmap-phase">
+        <div>
+          <p class="phase-label">Phase 1</p>
+          <h3>Multi-host, single-pathogen</h3>
+          <p class="phase-description">Assessing when surveillance in one host population adds value to inference and decisions for another.</p>
+        </div>
+        <svg class="phase-network" viewBox="0 0 144 84" role="img" aria-label="2 host populations connected to 1 pathogen" xmlns="http://www.w3.org/2000/svg">
+  <g class="network-edge">
+    <path d="M43 29 L72 63"/>
+    <path d="M101 29 L72 63"/>
+  </g>
+  <rect class="network-host" x="24" y="7" width="38" height="24" rx="4"/>
+  <text class="network-label" x="43" y="19">H1</text>
+  <rect class="network-host" x="82" y="7" width="38" height="24" rx="4"/>
+  <text class="network-label" x="101" y="19">H2</text>
+  <circle class="network-p1" cx="72" cy="65" r="13"/>
+  <text class="network-label" x="72" y="65">P1</text>
+</svg>
+      </div>
+
+      <div class="roadmap-phase">
+        <div>
+          <p class="phase-label">Phase 2</p>
+          <h3>Single-host, multi-pathogen</h3>
+          <p class="phase-description">Evaluating the benefits and trade-offs of monitoring several pathogens with shared surveillance resources.</p>
+        </div>
+        <svg class="phase-network" viewBox="0 0 144 84" role="img" aria-label="One host population connected to three pathogens" xmlns="http://www.w3.org/2000/svg">
+  <g class="network-edge">
+    <path d="M72 29 L24 63"/>
+    <path d="M72 29 L72 63"/>
+    <path d="M72 29 L120 63"/>
+  </g>
+  <rect class="network-host" x="53" y="7" width="38" height="24" rx="4"/>
+  <text class="network-label" x="72" y="19">H1</text>
+  <circle class="network-p1" cx="24" cy="65" r="13"/>
+  <text class="network-label" x="24" y="65">P1</text>
+  <circle class="network-p2" cx="72" cy="65" r="13"/>
+  <text class="network-label" x="72" y="65">P2</text>
+  <circle class="network-p3" cx="120" cy="65" r="13"/>
+  <text class="network-label" x="120" y="65">P3</text>
+</svg>
+      </div>
+
+      <div class="roadmap-phase">
+        <div>
+          <p class="phase-label">Phase 3</p>
+          <h3>Multi-host, multi-pathogen</h3>
+          <p class="phase-description">Designing and evaluating integrated One Health surveillance systems across hosts and pathogens.</p>
+        </div>
+        <svg class="phase-network" viewBox="0 0 144 84" role="img" aria-label="3 host populations connected to 3 pathogens" xmlns="http://www.w3.org/2000/svg">
+  <g class="network-edge">
+    <path d="M24 29 L24 63"/>
+    <path d="M24 29 L72 63"/>
+    <path d="M24 29 L120 63"/>
+    <path d="M72 29 L24 63"/>
+    <path d="M72 29 L72 63"/>
+    <path d="M72 29 L120 63"/>
+    <path d="M120 29 L24 63"/>
+    <path d="M120 29 L72 63"/>
+    <path d="M120 29 L120 63"/>
+  </g>
+  <rect class="network-host" x="5" y="7" width="38" height="24" rx="4"/>
+  <text class="network-label" x="24" y="19">H1</text>
+  <rect class="network-host" x="53" y="7" width="38" height="24" rx="4"/>
+  <text class="network-label" x="72" y="19">H2</text>
+  <rect class="network-host" x="101" y="7" width="38" height="24" rx="4"/>
+  <text class="network-label" x="120" y="19">H3</text>
+  <circle class="network-p1" cx="24" cy="65" r="13"/>
+  <text class="network-label" x="24" y="65">P1</text>
+  <circle class="network-p2" cx="72" cy="65" r="13"/>
+  <text class="network-label" x="72" y="65">P2</text>
+  <circle class="network-p3" cx="120" cy="65" r="13"/>
+  <text class="network-label" x="120" y="65">P3</text>
+</svg>
+      </div>
+      <figcaption>H: Host population &nbsp;·&nbsp; P: Pathogen. Lines represent surveillance targets, not transmission pathways.</figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="research-approach">
+    <h2 id="research-approach">Research approach</h2>
+    <p>My research on wildlife, livestock, and human infectious diseases provides the epidemiological basis for this programme. I use spatiotemporal analysis, Bayesian inference, and mechanistic models to study transmission and to distinguish the underlying infection process from the way it is observed through surveillance.</p>
+    <p class="approach-paragraph">I am particularly interested in when additional surveillance information reduces uncertainty, improves prediction, or changes a decision. These questions inform the allocation of surveillance resources and the design of systems that can adapt to changing risks.</p>
+    <p class="programme-link"><a href="surveillance-data-science.html"><strong>Surveillance Data Science →</strong></a></p>
+  </section>
+
+  <section>
+    <h2>Research domains</h2>
+    <div class="area-grid">
+      <a class="area-card" href="wildlife-disease-epidemiology.html">
+        <div class="name">Wildlife Disease Epidemiology</div>
+      </a>
+      <a class="area-card" href="zoonotic-epidemiology.html">
+        <div class="name">Zoonotic Epidemiology</div>
+      </a>
+      <a class="area-card" href="human-infectious-disease-epidemiology.html">
+        <div class="name">Human Infectious Disease Epidemiology</div>
+      </a>
+      <a class="area-card" href="livestock-infectious-epidemiology.html">
+        <div class="name">Livestock Infectious Disease Epidemiology</div>
+      </a>
+    </div>
+  </section>
+
+  <footer>Jun-Sik Lim · Research</footer>
+</main>
+</body>
+</html>
